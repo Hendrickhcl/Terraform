@@ -1,0 +1,6 @@
+{
+  "httpMethod": "GET",
+  "path": "/api/health",
+  "headers": {},
+  "body": null
+}
